@@ -2,7 +2,7 @@
 <div align="center">
 
 <!-- Header Badge -->
-<img src="https://img.shields.io/badge/Bhadra--B-Security%20%26%20Systems-0D1117?style=for-the-badge&logo=github&logoColor=00FF9C" alt="Header" />
+<img src="https://img.shields.io/badge/Bhadra--B-0D1117?style=for-the-badge&logo=github&logoColor=00FF9C" alt="Header" />
 
 <br />
 
