@@ -13,6 +13,6 @@
  | |_) | | | | (_| | (_| | | | (_| | | |_) |
  |____/|_| |_|\__,_|\__,_|_|  \__,_| |____/ 
 
- BTech CSE Student · Defensive Cybersecurity · Structured Systems
+ BTech CSE Student At GEC Palakkad 
 Palakkad, Kerala, India
 
